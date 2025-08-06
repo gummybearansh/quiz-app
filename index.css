@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, Helvetica, sans-serif; 
+    background-color: black;
+    overflow: hidden;
+}
+
+#container {
+    background-color: #ffe4c4;
+    padding: 30px;
+    border-radius: 20px;
+    width: 600px;
+    margin: 200px auto;
+    display: flex;
+    flex-direction: column;
+    border: 5px solid rgb(151, 146, 146);
+    position: relative;
+    padding-bottom: 80px;
+    /* justify-content: center;
+    align-items: center; */
+}
+
+#form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 20px;
+}
+
+button {
+    width: 200px;
+    padding: 5px;
+    margin-top: 25px;
+    color: white;
+    background-color: black;
+    cursor: pointer;
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+h2 {
+    margin: 0px auto;
+    margin-bottom: 20px;
+}
+
+label {
+    margin-left: 8px;
+}
+
+.stars {
+    width: 100vw;
+    height: 100vw;
+    z-index: -1;
+}
+
+
+.star {
+    width: 3px;
+    height: 3px;    
+    border-radius: 50%;
+    background-color: #f0f0f0;
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+    position: absolute;
+    animation: twinkle 2s infinite;
+}
+
+@keyframes twinkle { 
+    0% {opacity: 1;}
+    50% {opacity: 0.3;}
+    100% {opacity: 1;}
+}
+
+input[type="radio"] {
+    appearance: none;
+    margin: 7px;
+    border-radius: 10%;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #2f2f2f;
+    transition: 0.2 all linear;
+    position: relative;
+    top: 10px;
+}
+
+input[type="radio"]:checked {
+  border: 6px solid black; 
+}
+
+
+button:hover {
+  background-color: white;
+  color: black;
+  outline: 3px solid black;
+}
